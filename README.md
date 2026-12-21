@@ -561,3 +561,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## Disclaimer
 
 This tool is for educational and authorized security testing purposes only. The authors are not responsible for any misuse or damage caused by this tool.
+
+---
+
+Built and maintained by [IntegSec](https://integsec.com), an offensive cybersecurity firm.
